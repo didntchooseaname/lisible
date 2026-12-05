@@ -53,17 +53,17 @@
     "typecheck": "bun scripts/check-variants.ts --typecheck-only"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.14.0",
-    "@biomejs/biome": "^2.6.8",
+    "@axe-core/playwright": "^4.14.1",
+    "@biomejs/biome": "^2.6.9",
     "@happy-dom/global-registrator": "^21.0.4",
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.65.2",
     "hastscript": "^9.0.3",
     "rehype-stringify": "^10.0.1",
     "remark-directive": "^4.0.0",
     "remark-gfm": "^4.0.1",
     "remark-parse": "^11.0.0",
     "remark-rehype": "^11.1.2",
-    "sharp": "^0.35.5",
+    "sharp": "^0.35.6",
     "unified": "^11.0.5",
     "unist-util-visit": "^5.2.0"
   },

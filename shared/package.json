@@ -5,14 +5,14 @@
   "description": "Shared core consumed by every Lisible variant through the @shared/* alias.",
   "type": "module",
   "dependencies": {
-    "@astrojs/rss": "^4.0.19",
+    "@astrojs/rss": "^4.0.20",
     "@resvg/resvg-js": "^2.6.2",
     "clsx": "^2.1.1",
     "github-slugger": "^2.0.0",
     "hastscript": "^9.0.3",
     "open-graph-scraper": "^6.13.0",
-    "satori": "^0.63.2",
-    "tailwind-merge": "^3.7.1",
+    "satori": "^0.64.3",
+    "tailwind-merge": "^3.7.3",
     "unified": "^11.0.5",
     "unist-util-visit": "^5.2.0"
   },
