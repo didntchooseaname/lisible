@@ -66,11 +66,7 @@ export const STROKE_ICON_ATTRS = {
  *   empty (motion-primitives).
  */
 export type CalloutLabelMode =
-  | "inline"
-  | "deep-text"
-  | "text-nodes"
-  | "shallow-text"
-  | "shallow-raw";
+  "inline" | "deep-text" | "text-nodes" | "shallow-text" | "shallow-raw";
 
 export type CalloutHeader =
   | {

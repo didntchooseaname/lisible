@@ -10,7 +10,7 @@
     "clsx": "^2.1.1",
     "github-slugger": "^2.0.0",
     "hastscript": "^9.0.3",
-    "open-graph-scraper": "^6.14.0",
+    "open-graph-scraper": "^6.14.1",
     "satori": "^0.64.3",
     "tailwind-merge": "^3.7.3",
     "unified": "^11.0.5",

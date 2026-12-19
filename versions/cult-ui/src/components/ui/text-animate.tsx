@@ -5,14 +5,7 @@ import { motion, useAnimation, useInView } from "motion/react";
 import { type FC, useRef } from "react";
 
 type AnimationType =
-  | "fadeIn"
-  | "fadeInUp"
-  | "popIn"
-  | "shiftInUp"
-  | "rollIn"
-  | "whipIn"
-  | "whipInUp"
-  | "calmInUp";
+  "fadeIn" | "fadeInUp" | "popIn" | "shiftInUp" | "rollIn" | "whipIn" | "whipInUp" | "calmInUp";
 
 interface Props extends HTMLMotionProps<"div"> {
   text: string;
