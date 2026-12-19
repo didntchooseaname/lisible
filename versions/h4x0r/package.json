@@ -42,7 +42,7 @@
     "lucide-react": "^1.94.0",
     "mdast-util-to-hast": "^13.2.2",
     "mermaid": "^12.4.1",
-    "motion": "^14.14.0",
+    "motion": "^15.0.3",
     "open-graph-scraper": "^6.14.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
