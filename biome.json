@@ -15,6 +15,7 @@
       "!bun.lock",
       "!**/bun.lock",
       "!.drift-baseline.json",
+      "!**/CHANGELOG.md",
       "!**/.link-card-cache.json",
       "!docs/previews",
       "!**/*.astro",
