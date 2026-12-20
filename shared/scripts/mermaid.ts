@@ -9,6 +9,19 @@
  * cache share too little with this skeleton.
  */
 
+/**
+ * Mermaid 13 measures and styles labels with the font family it is given and
+ * drops a value it cannot use as is, such as var(--font-sans), for its Arimo
+ * default. A lone CSS custom property is therefore resolved against the root
+ * element first; any other value is returned untouched.
+ */
+export function resolveCssVariable(value: string): string {
+  const match = /^var\((--[\w-]+)\)$/.exec(value.trim());
+  if (!match) return value;
+  const resolved = getComputedStyle(document.documentElement).getPropertyValue(match[1]).trim();
+  return resolved || value;
+}
+
 export interface MermaidLike {
   initialize(config: Record<string, unknown>): void;
   render(id: string, code: string): Promise<{ svg: string }>;
@@ -102,7 +115,11 @@ export function createMermaidClient(options: MermaidClientOptions): void {
 
   async function initMermaid(): Promise<MermaidLike> {
     const mermaid = await loadMermaid();
-    mermaid.initialize({ startOnLoad: false, ...options.config() });
+    const config = options.config();
+    if (typeof config.fontFamily === "string") {
+      config.fontFamily = resolveCssVariable(config.fontFamily);
+    }
+    mermaid.initialize({ startOnLoad: false, ...config });
     return mermaid;
   }
 

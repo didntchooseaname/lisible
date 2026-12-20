@@ -1,3 +1,4 @@
+import { resolveCssVariable } from "@shared/scripts/mermaid";
 import {
   bindDiagramControls,
   type PanZoomControls,
@@ -36,8 +37,10 @@ async function initMermaid(): Promise<MermaidApi> {
   mermaid.initialize({
     startOnLoad: false,
     theme: dark ? "dark" : "neutral",
-    fontFamily: "var(--font-mono)",
+    fontFamily: resolveCssVariable("var(--font-mono)"),
     securityLevel: "loose",
+    // Mermaid 13 paints its dark theme nodes navy: keep the neutral terminal look.
+    themeVariables: dark ? { mainBkg: "#1f2020", nodeBorder: "#cccccc" } : {},
   });
   return mermaid;
 }

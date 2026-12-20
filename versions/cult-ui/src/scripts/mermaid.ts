@@ -96,11 +96,17 @@ createMermaidClient({
   source: (embed) => embed.dataset.mermaidSrc ?? "",
   config: () => {
     const accent = accentColor();
+    const dark = isDark();
     return {
-      theme: isDark() ? "dark" : "default",
+      theme: dark ? "dark" : "default",
       fontFamily: "var(--font-sans)",
       securityLevel: "strict",
-      themeVariables: accent ? { lineColor: accent, primaryBorderColor: accent } : {},
+      themeVariables: {
+        // Mermaid 13 paints its dark theme nodes navy and ignores
+        // primaryBorderColor there: keep the neutral fill and the accent border.
+        ...(dark ? { mainBkg: "#1f2020", nodeBorder: accent || "#cccccc" } : {}),
+        ...(accent ? { lineColor: accent, primaryBorderColor: accent } : {}),
+      },
     };
   },
   diagramId: () => `mmd-${Math.random().toString(36).slice(2, 9)}`,
