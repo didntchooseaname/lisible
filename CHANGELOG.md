@@ -4,6 +4,29 @@ All notable changes to this project are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html). Releases are managed with release-please: entries below the Unreleased heading are generated from Conventional Commits.
 
+## [0.2.3](https://github.com/didntchooseaname/lisible/compare/v0.2.2...v0.2.3) (2026-12-20)
+
+
+### Bug fixes
+
+* **content:** give the demo article links descriptive text ([cc0141f](https://github.com/didntchooseaname/lisible/commit/cc0141f771ea9e34d31a67708ed8b77e45c6bb15))
+* **diagrams:** keep the site fonts and neutral dark nodes on mermaid 13 ([0debb0e](https://github.com/didntchooseaname/lisible/commit/0debb0e92c1225100091dc1227b9d5a1f4e46d25))
+* **diagrams:** queue the theme re renders behind the first render ([6d3698e](https://github.com/didntchooseaname/lisible/commit/6d3698ec1abd76915ef42f6b5ca94c90af536333))
+* **diagrams:** queue the theme re renders behind the first render ([d0d706e](https://github.com/didntchooseaname/lisible/commit/d0d706e48d150c0bc3e74cafa28491c4f49dc552))
+
+
+### Maintenance
+
+* **deps:** bump actions/setup-node from 7.1.0 to 7.2.0 ([ce628f8](https://github.com/didntchooseaname/lisible/commit/ce628f8aefc9c9fdcaa7dd4d2f9ab727e71e0695))
+* **deps:** bump googleapis/release-please-action from 5.0.0 to 5.0.1 ([08f8808](https://github.com/didntchooseaname/lisible/commit/08f8808e1c8e00f405dfcb37c50671bd7b57c28a))
+* **deps:** bump googleapis/release-please-action from 5.0.1 to 5.0.3 ([cc32a81](https://github.com/didntchooseaname/lisible/commit/cc32a81dd95c1ae5b184ca2ac53602139d7557d9))
+* **deps:** bump mermaid to 13.0.0, motion to 15.0.3 and satori to 0.67.1 ([8f07508](https://github.com/didntchooseaname/lisible/commit/8f07508db2616f4288d4ae2602686628b6b63b9c))
+* **deps:** bump the codeql-action group with 2 updates ([8ecc79d](https://github.com/didntchooseaname/lisible/commit/8ecc79dbdf303c2746e7fcc09c7f5cf18fed377f))
+* **deps:** bump the codeql-action group with 2 updates ([94714af](https://github.com/didntchooseaname/lisible/commit/94714afcde6e6bf137ec930f72852455e0e11fa8))
+* **deps:** bump the minor-and-patch group across 1 directory with 22 updates ([0efc0fd](https://github.com/didntchooseaname/lisible/commit/0efc0fdbaeb0bcb19cce8ee7f03a2c42f69c2f2d))
+* **deps:** bump the minor-and-patch group across the workspace ([cf36133](https://github.com/didntchooseaname/lisible/commit/cf361333a68d15fdff696d62d9826552520784dc))
+* **lint:** leave the generated changelogs to release-please ([f134eb0](https://github.com/didntchooseaname/lisible/commit/f134eb09b769b1d0f1e0105cac0bcd90ad10e65d))
+
 ## [0.2.2](https://github.com/didntchooseaname/lisible/compare/v0.2.1...v0.2.2) (2026-11-25)
 
 ### Maintenance
